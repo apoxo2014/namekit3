@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI-powered Chinese name generator using large language models">
+  <title>LLM Name Generator - 智能姓名生成器</title>
+  <link rel="stylesheet" href="/styles.css">
+  <!-- Supabase CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <div id="app">
+    <header class="header">
+      <div class="header-content">
+        <h1>智能姓名生成器</h1>
+        <div class="header-actions">
+          <button id="history-btn" class="btn-history" title="查看历史 View History">
+            📜 历史
+          </button>
+          <button id="login-btn" class="btn-login" title="登录 Login">
+            🔐 登录
+          </button>
+          <div id="user-menu-container"></div>
+        </div>
+      </div>
+      <p class="subtitle">AI-Powered Chinese Name Generator</p>
+    </header>
+
+    <main class="main-content">
+      <section class="input-section">
+        <div id="name-input-form"></div>
+      </section>
+
+      <section class="results-section">
+        <div id="loading-indicator" class="loading hidden">
+          <div class="spinner"></div>
+          <p>正在生成姓名...</p>
+        </div>
+        
+        <div id="error-message" class="error hidden"></div>
+        
+        <div id="name-display-list"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Powered by Large Language Models</p>
+    </footer>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

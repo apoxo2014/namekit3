@@ -1,0 +1,24 @@
+{
+  "name": "namekit3",
+  "version": "1.0.0",
+  "description": "LLM-powered Chinese name generator web application",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest",
+    "test:ui": "vitest --ui"
+  },
+  "keywords": ["name-generator", "llm", "chinese-names"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^5.4.21",
+    "vitest": "^1.0.0"
+  },
+  "dependencies": {
+    "pinyin-pro": "^3.27.0",
+    "sql.js": "^1.13.0"
+  }
+}
